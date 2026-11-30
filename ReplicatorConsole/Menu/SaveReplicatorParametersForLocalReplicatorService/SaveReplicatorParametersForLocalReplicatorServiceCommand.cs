@@ -41,6 +41,14 @@ public sealed class SaveReplicatorParametersForLocalReplicatorServiceCommand : C
             return false;
         }
 
+        //თუ ფაილის ფოლდერი არ არსებობს, შევქმნათ
+        //თუ ფოლდერის შექმნა ვერ მოხერხდა (შეცდომა უკვე გამოტანილია), გავჩერდეთ
+        if (!FileStat.CreatePrevFolderIfNotExists(parameters.ReplicatorParametersFileNameForLocalReplicatorService,
+                true))
+        {
+            return false;
+        }
+
         //შევინახოთ პარამეტრების ფაილი
         await _parametersManager.Save(parameters, "Parameters for ReServer Saved",
             parameters.ReplicatorParametersFileNameForLocalReplicatorService, cancellationToken);
