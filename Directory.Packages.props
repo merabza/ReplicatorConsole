@@ -4,11 +4,11 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="AppCliTools.CliParameters" Version="1.0.9839.34064" />
-    <PackageVersion Include="AppCliTools.CliParametersDataEdit" Version="1.0.9839.34064" />
-    <PackageVersion Include="AppCliTools.CliParametersExcludeSetsEdit" Version="1.0.9839.34064" />
-    <PackageVersion Include="AppCliTools.CliTools" Version="1.0.9839.34064" />
-    <PackageVersion Include="ReplicatorShared.Data" Version="1.0.9839.34010" />
+    <PackageVersion Include="AppCliTools.CliParameters" Version="1.0.9840.39914" />
+    <PackageVersion Include="AppCliTools.CliParametersDataEdit" Version="1.0.9840.39914" />
+    <PackageVersion Include="AppCliTools.CliParametersExcludeSetsEdit" Version="1.0.9840.39914" />
+    <PackageVersion Include="AppCliTools.CliTools" Version="1.0.9840.39914" />
+    <PackageVersion Include="ReplicatorShared.Data" Version="1.0.9840.39877" />
     <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.38.0.16364" />
     <PackageVersion Include="System.CommandLine" Version="3.0.1" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
