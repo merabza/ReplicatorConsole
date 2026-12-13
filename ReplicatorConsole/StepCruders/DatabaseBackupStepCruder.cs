@@ -23,8 +23,7 @@ public sealed class DatabaseBackupStepCruder : StepCruder<DatabaseBackupStep>
     {
         string? parametersFileName = parametersManager.ParametersFileName;
 
-        var tempFieldEditors = new List<FieldEditor>();
-        tempFieldEditors.AddRange(FieldEditors);
+        List<FieldEditor> tempFieldEditors = [.. FieldEditors];
         FieldEditors.Clear();
 
         FieldEditors.Add(new DatabaseServerConnectionNameFieldEditor(application, logger, httpClientFactory,
